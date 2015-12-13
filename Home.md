@@ -2,9 +2,9 @@
 
 ## Sun Dec 13, 2015
 
-- Discussion with Ali E. and Omar H. about more efficient ways of updating the group about findings and opportunities for collaboration. Email vs Wiki discussed. 
+- Discussion with Ali E. and Omar H. about more efficient ways of updating the group on personnal findings and opportunities for collaboration. Email vs Wiki discussed. 
 - Github wiki as a start to demonstrate the concept. More improvements to come later. 
-- Creation of the [Ismail's Log](https://github.com/thetraveler123/Ismail-Log/wiki/). This log will be updated with everyday findings/discussions related to regenerative and sustainable living. Idea inspired from the [OSE log system](http://opensourceecology.org/wiki/Logs) and the [Marcin Log](http://opensourceecology.org/wiki/Marcin_Log). 
+- Creation of the [Ismail's Log](https://github.com/thetraveler123/Ismail-Log/wiki/). This log will be updated with everyday findings/discussions by myself related to regenerative and sustainable living. Idea inspired from the [OSE log system](http://opensourceecology.org/wiki/Logs) and the [Marcin Log](http://opensourceecology.org/wiki/Marcin_Log). Simple and functional. 
 
 Updates: 
 - Project idea#1. [DIY Biogas Digestor](https://www.youtube.com/watch?v=Cwm5Rm8uIsk): Biogas production from organic leftovers. Idea discussed with Ali E. and Omar H. : Come up with a simple Biogas Digestor design - write bill of materials, get materials ready - make prototype 1 at 'Marrakesh Organics' during a two-days get together. Open sourcing the design and results? "Open Source Biogas Digestor" at 'Marrakesh Organics'.
