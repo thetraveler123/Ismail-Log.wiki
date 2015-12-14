@@ -1,5 +1,9 @@
 # Ismail Log
 
+## Mon Dec 14, 2015
+
+ _in progress_
+
 ## Sun Dec 13, 2015
 
 - Discussion with Ali E. and Omar H. about more efficient ways of updating the group on personnal findings and opportunities for collaboration. Email vs Wiki discussed. 
