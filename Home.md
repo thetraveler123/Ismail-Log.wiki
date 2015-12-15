@@ -1,5 +1,9 @@
 # Ismail Log
 
+## Tue Dec 15, 2015
+
+ _In Progress_
+
 ## Mon Dec 14, 2015
 
 - Morning trip to the livestock market. Reflection: checking out [literature](http://www.sciencedirect.com/science/book/9780126012507) on the psychology of bargaining and markets. 
