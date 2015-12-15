@@ -2,7 +2,11 @@
 
 ## Mon Dec 14, 2015
 
- _in progress_
+- Morning trip to the livestock market. Reflection: checking out [literature](http://www.sciencedirect.com/science/book/9780126012507) on the psychology of bargaining and markets. 
+- Farm tour with Omar H.: Presentation of the [food forest](http://www.permaculture.org/demonstration-site/food-forest/) on the north side of the property. Discussion about the design rationale: importance of food forestery in a farm, tree spacing, tree species selection, the importance of starting small then scaling up, soil bio-fertilizers [compost tea](http://www.homecompostingmadeeasy.com/composttea.html), animal systems for a food forest, compost tea/electric fence/drip irrigation as game changing technologies on a farm - Marrakesh Organics [Master Plan](https://marrakeshorganics.wordpress.com/master-plan/) - Forestery Section 
+- Discussing with Omar H. the vision for an ecovillage: farming, technology production as community enablers. The real goal would be creating an environment of authentic intellectual production.
+- Discussing with Omar H. [OSE Aquaponics Workshop](opensourceecology.org/aquaponic-greenhouse-workshop/) - [OSE Aquaponics Workshop pictures](https://drive.google.com/drive/u/0/folders/0B7pE5Y9PpJCXWDhaNkNUbHc5ZVE) - [OSE Aquaponics Greenhouse Workshop Report](http://opensourceecology.org/wiki/Aquaponic_Greenhouse_Workshop) - [OSE Greenhouse Workshop Financial Analysis](https://docs.google.com/spreadsheets/d/1V_K_v6c9-CZmkgtG1jvgUAGDpRGN5QNDrh26XYiEvB0/edit?pli=1#gid=0)
+- Next step: making a [biogas digester](https://www.youtube.com/watch?v=Cwm5Rm8uIsk) at Marrakesh Organics
 
 ## Sun Dec 13, 2015
 
