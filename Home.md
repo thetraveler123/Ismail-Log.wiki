@@ -3,8 +3,9 @@
 ## Tue Dec 15, 2015
 
 - Jean Martin Fortier [workshop videos](https://www.youtube.com/playlist?list=PLCeA6DzL9P4uRadXW0_hj5Ct3EAqWH1zl) #6 (Soil Management), #7 (Cover Crop) and #8 (Precision Seeders). Take away: Managerial Skills are a good source of inspiration.
-- More infos about JM-F 1.5 acre exploitation in Quebec (Cold climate): 
+- More infos about JM-F 1.5 acre (0.74 hectare) micro-farm in Quebec (Cold climate): 
 [Site Design](http://s3.postimg.org/4gs0xcwgj/Site_Design.jpg) - [Start up Cost](http://s18.postimg.org/5b5kdbiuh/Start_up_cost_of_the_far.jpg) - [Vegetables Bed Design](http://s18.postimg.org/tvdgh7t49/vegetables_bed_design.jpg) - [Typical Annual Sales](http://s7.postimg.org/c3fnft323/Typical_Annual_sales.jpg) - [CSA Model Advantages](http://s27.postimg.org/h596m3i37/Advantages_of_the_CSA_Model.jpg) - [Crop Planning Schedule](http://s24.postimg.org/kp17yhpid/crop_planning_production_schedule.jpg) - [Crop Rotation Schedule](http://s29.postimg.org/73802llp3/10_year_Crop_rotation_schedule.jpg) - [Composting Strategy](http://s15.postimg.org/iylbjfd8b/composting_strategy.jpg) - [Cover Crops used](http://s14.postimg.org/lojb4ww0h/cover_crops_used.jpg) - [Pest Management](http://s28.postimg.org/p9mup4aa5/pest_management.jpg) 
+- [Technical blogging standards](http://opensourceecology.org/wiki/Technical_Blogging_Standards) to update the crew about future projects (biogas digester, biofuel system, Food forest ... etc) - Importance of having a [timelapse camera](http://www.microchoix.ma/fiche-154891-Energy_Sport_Cam_Pro.html) and a regular camera for documentation - 
 
 
 ## Mon Dec 14, 2015
